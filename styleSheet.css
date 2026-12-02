@@ -170,6 +170,8 @@ img {border-radius: 5%;}
 		text-align: center;
 	}
 
+	/* SCREEN SIZE SPECIFIC */
+
 	@media screen and (max-width:800px) {
 		.columnDiv {flex-flow: column;}
 			.columnDiv > div, .columnDiv > img {width:100%;}
@@ -178,6 +180,12 @@ img {border-radius: 5%;}
 		.splitDiv {flex-flow: column;}
 			.splitDiv > * {width:100%;}
 			.splitDiv > *:nth-child(2) {width:100%;}
+
+		.desktopOnly {display:none;}
+	}
+
+	@media screen and (min-width:801px){
+		.mobileOnly {display:none;}
 	}
 
 /* SPECIAL CONTENT (FOR HOME PAGE) */
@@ -198,6 +206,7 @@ img {border-radius: 5%;}
 				padding:var(--morePadding) var(--stndPadding); max-width: none;
 			}
 				.cardboardSection .content {width:100%; max-width: var(--maxContentWidth);} 
+
 
 
 

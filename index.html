@@ -8,6 +8,24 @@
 	<style>
 		#ttbTitle {transition: 0.8s; scale:1;}
 			#ttbTitle.smol {scale:0;}
+
+		.section {
+			width:100%; margin:auto; position: relative;
+			padding:0px;
+			max-width:1600px;
+		}
+
+			.container {
+				width:100%; padding:20px; margin:auto; position: relative;
+				max-width:1400px;
+			}
+
+		.banner {
+			width:100%; height:calc(100dvh - var(--headerWidth));
+			margin:0; padding:0; position:relative; display:flex;
+		}
+			.banner > img {position: absolute; top:0; left:0; bottom:0; right:0; object-fit: cover;}
+			.banner > div.centered {align-self: center; justify-self: center; text-align: center;}
 	</style>
 
 <body onload="document.getElementById('loader').classList.add('hidden'); document.getElementById('ttbTitle').classList.remove('smol'); addListener();" style="margin-top:0;">
@@ -19,140 +37,6 @@
 		<div style="text-align: center;">
 			<img class='titleImg smol' id="ttbTitle" src="files/fullRes/ttb_title.png" style="filter:drop-shadow(2px 4px 6px black);">
 			<h2 style="text-align: center; margin:0;" class="bright">A stop-motion musical adventure</h2>
-		</div>
-	</section>
-
-	<div class="spacer"></div>
-
-	<section>
-		<div>
-			<div class="columnDiv half">
-				<div>
-					<h2>About the Film</h2>
-					In a dystopian world where humanity is puppeted by giant stone hands in the sky, a brave young girl escapes her strings to protect the planet’s last surviving flower.
-					<p>Together with her floral companion and an unexpected friend, she must outrun mechanical nightmares and build back a once-thriving rebellion to sever the world’s ties and discover true freedom.</p>
-					<p><b>Written and directed by Jacob Painter</b></p>
-					<a href="people">View full Cast & Crew</a>
-				</div>
-				<img src="files/lowRes/handOnly_withStrings.png">
-			</div>
-		</div>
-	</section>
-
-	<section class='fV'>
-		<img class="bkg" src="files/fullRes/park.JPG">
-		<div class="fsc">
-			<div class="bright topLeft">
-				<h1 style="margin:50px 0 0 0; line-height:75%; font-size:2.5em; font-family: 'Playwrite FR Trad', cursive; text-transform:none; font-style: italic;">Welcome to</h1>
-				<h1 style="margin:5px 0 10px 0; font-size:4em">EVERGREEN</h1>
-				A once loved city that has been reimagined as the promise of yesterday...
-			</div>
-			<div class="bright bottomRight">
-				It’s as if the 70’s were just getting ready to end when someone came in and slammed a 50’s facade over them.
-			</div>
-		</div>
-	</section>
-
-	<section>
-		<div>
-			<div class="columnDiv half">
-				<div>
-					<h2>Meet Amara</h2>
-					Our film's lead is a fearless and inventive spirit. With one string cut, she discovers the strength to fight against the Helping Hands. 
-					<p>Guided by her mother's love for plants and her brother's passion for engineering, Amara works to rebuild what the world has lost. Her journey centers on helping the last surviving flower, Little Ray, reach safety so it can grow again</p>
-					<p>Curious, clever, and resilient, she knows anything is possible if you just give it a chance!</p>
-				</div>
-				<img src="files/lowRes/amaraOnly_withStrings.png">
-			</div>
-		</div>
-	</section>
-
-	<div class="spacer"></div>
-
-	<section class="cardboardSection">
-		<img src="files/lowRes/cardboard/cardboard_card_1.png">
-		<div class="container">
-			<div class="content">
-				<div class="columnDiv">
-					<img src="files/lowRes/LR-amaraAndLittleRay.png">
-					<div>
-						<h2>Amara's Sidekick, Toby</h2>
-						Toby is quite good ad hide-and-go-seek, watching the strung-up world from the safety of his treehouse nextdoor to Amara. In an effort to hang onto the past he remembers, he spends most of his time watching reruns of his favorite TB show, <em>Harmonious Rex and the Electrobites</em>. 
-						<p>Despite being afraid of the world outside his backyard, Toby will do anything to help Amara.</p>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-
-	<div class="spacer"></div>
-
-	<section>
-		<div style="text-align: center;">
-			<img src="files/lowRes/helpingHands.png" class="titleImg">
-			<div style="max-width: 900px; margin:auto;">
-				<h2>The Helping Hands</h2>
-				These outer-wordly stone controllers have decended upon Evergreen and strung up the town.
-				<p>Under the guise of providing uniformity, structure, and purpose, the Hands employ mechanical tyrants and puppet-like control over the town's citizens to mine resources and exploit the world they've conqured.</p>
-			</div>
-		</div>
-	</section>
-
-	<div class="spacer"></div>
-
-	<section class='fV'>
-		<img class="bkg" src="files/fullRes/planetscape.JPG">
-		<div class="fsc flipped">
-			<div class="bright topLeft">
-			<h1 style="margin:5px 0 10px 0; font-size:4em">A New World</h1>
-			</div>
-			<div class="bright bottomRight halfWidth">
-				text.
-			</div>
-		</div>
-	</section>
-
-	<div class="separater"></div>
-
-	<section>
-		<div>
-			<div class="columnDiv alignTop">
-				<div>
-					<h2>Original Music</h2>
-					Amara and Toby's adventure is told in part with a soundtrack of 7 original musical numbers, written by <b>Jacob Painter</b> and <b>Leo Simpe-Asante</b>.
-					<p>The soundtrack is simultaneously intense and orchestral, but also simple and grounded and reflects the style of the animation.</p>
-					<h3>Tracklist</h3>
-					<ol style="font-style: italic;">
-						<li>Ties That Bind</li>
-						<li>What Can These Hands Do</li>
-						<li>Harmonious Rex and the Electrobites</li>
-						<li>Little Ray and I</li>
-						<li>Into the Stars</li>
-						<li>Little Ray and I (Reprise)</li>
-						<li>Give It a Chance</li>
-					</ol>
-					<h4><a href="https://soundcloud.com/ties-that-bind-86069041/sets/ties-that-bind-songwriter/s-xOM3gusA0So?si=994134ca7b1045e8beecb56b94d8dc5e&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing">Listen on Soundcloud</a></h4>
-				</div>
-				<img src="files/lowRes/amaraSinging.png">
-			</div>
-		</div>
-	</section>
-
-	<div class="separater"></div>
-
-	<section>
-		<div>
-			<div class="splitDiv">
-				<img src="files/lowRes/amp.png">
-				<div>
-					<h2>Support the Film</h2>
-					Amara and Toby's story is an important one to tell, and we need your support! If you would like to support the film, or participate in its production, please contact us:
-					<p>
-						<b>tiesthatbindfeature@gmail.com</b> | <a style="cursor:pointer" onclick="navigator.clipboard.writeText('tiesthatbindfeature@gmail.com')">copy</a>
-					</p>
-				</div>
-				<img src="files/lowRes/volt.png">
-			</div>
 		</div>
 	</section>
 

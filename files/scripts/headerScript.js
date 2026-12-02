@@ -52,6 +52,9 @@ function bypassDisclaimer(){
     }else if(document.getElementById('pEnter').value == 'jacob'){
         localStorage.setItem('allowViewing', 'alwaysTrue');
         window.location.reload();
+    }else{
+        alert('Error: Password Incorrect\nPassword is case-sensitive.');
+        document.getElementById('pEnter').select();
     }
 }
 
