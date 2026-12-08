@@ -244,6 +244,7 @@ img {border-radius: 5%;}
 
 	#header.trans {background: rgba(255,255,255,0); color:white;}
 		#header.trans > div > div > a {color:white;}
+		#header.trans > div > div > a > img {filter: brightness(0) invert(1);}
 		#header.trans > div > div > a:hover {color:var(--lightGreen);}
 
 	#header > div {

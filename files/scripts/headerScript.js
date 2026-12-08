@@ -5,9 +5,9 @@ const loader = document.getElementById('loader');
 const pageHead = document.getElementById('pgHead');
 
 const headLinks = [
-    "<a href=\"people\">Creative Team</a>"
-    //"<a href=\"contribute\">How to Support</a>"
-    //"<a href=\"\"><img src=\'files/lowRes/instaIcon.png\'>"
+    "<a href=\"people\">Creative Team</a>",
+    //"<a href=\"contribute\">How to Support</a>" 
+    "<a href=\"https://www.instagram.com/tiesthatbindmovie\"><img src=\'files/lowRes/instaIcon.png\'>"
 ];
 
 pageHead.innerHTML += '<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">\
