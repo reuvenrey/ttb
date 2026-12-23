@@ -8,6 +8,12 @@
 	<style>
 		#ttbTitle {transition: 0.8s; scale:1;}
 			#ttbTitle.smol {scale:0;}
+
+		.specialDiv {
+			width:100%; max-width: var(--maxContentWidth); margin:auto; position:relative;
+			aspect-ratio: 4/3; display:block;
+			text-shadow: 1px 1px 1px rgba(240, 240, 240, 0.5);
+		}
 	</style>
 
 <body onload="document.getElementById('loader').classList.add('hidden'); document.getElementById('ttbTitle').classList.remove('smol'); addListener();" style="margin-top:0;">
@@ -28,17 +34,15 @@
 		<section style="padding-bottom: 0px;">
 
 			<!-- Desktop -->
-			<div class="container desktop_only">
-				<div class="columnDiv">
-					<div style="font-size:24px;">
-						<h1 style="text-align: center;">About the Film</h1>
-						In a dystopian world where humanity is puppeted by giant stone hands in the sky, a brave young girl escapes her strings to protect the planet’s last surviving flower.
-						<p>Together with her floral companion and an unexpected friend, she must outrun mechanical nightmares and build back a once-thriving rebellion to sever the world’s ties and discover true freedom.</p>
-						<!--<p><b>Written and directed by Jacob Painter</b></p>-->
-						<p ><a href="people">View full Cast & Crew</a></p>
-					</div>
-					<img src="files/lowRes/desktop/handOnly_withStrings.png" style="scale:1.3;">
+			<div class="specialDiv desktop_only">
+				<div style="font-size:22px; position:absolute; top:50%; left:0; transform: translateY(-50%); width:50%;">
+					<h1 style="text-align: center;">About the Film</h1>
+					In a dystopian world where humanity is puppeted by giant stone hands in the sky, a brave young girl escapes her strings to protect the planet’s last surviving flower.
+					<p>Together with her floral companion and an unexpected friend, she must outrun mechanical nightmares and build back a once-thriving rebellion to sever the world’s ties and discover true freedom.</p>
+					<!--<p><b>Written and directed by Jacob Painter</b></p>-->
+					<p ><a href="people">View full Cast & Crew</a></p>
 				</div>
+				<img src="files/lowRes/desktop/handOnly_withStrings.png" style="height:100%; float:right;">
 			</div>
 
 			<!-- Mobile -->
@@ -59,9 +63,13 @@
 	<!-- First Slider: Welcome to Evergreen -->
 		<section style="padding-top: 0px; padding-bottom: 0px;">
 			<div class="container">
-				<img src="files/lowRes/welcomeSign.png" class='desktop_only' style="width:40%; top:-40px; left:-40px; height:auto; position:absolute; transform: rotate(-10deg); z-index:799; filter: drop-shadow(2px 4px 6px black);">
+				<!-- Sliders -->
 				<div class="sliderContainer desktop shadow" id="welcomeSlider_desktop"></div>
 				<div class="sliderContainer mobile" id="welcomeSlider_mobile"></div>
+
+				<!-- Special Sign and Border -->
+				<img src="files/fullRes/sliderBorder.png" style="position:absolute; top:0; left:0; width:100%; height:100%; pointer-events: none;">
+				<img src="files/lowRes/welcomeSign.png" style="width:40%; top:-40px; left:-40px; height:auto; position:absolute; transform: rotate(-10deg); z-index:799; filter: drop-shadow(2px 4px 6px black);">
 			</div>
 		</section>
 
@@ -70,30 +78,27 @@
 			<!-- Mobile -->
 			<div class="container mobile_only">
 				<div class="columnDiv half">
+					<img class='' src="files/lowRes/amaraOnly_withStrings.png">
 					<div>
 						<h2>Meet Amara</h2>
 						Our film's lead is a fearless and inventive spirit. With one string cut, she discovers the strength to fight against the Helping Hands. 
 						<p>Guided by her mother's love for plants and her brother's passion for engineering, Amara works to rebuild what the world has lost. Her journey centers on helping the last surviving flower, Little Ray, reach safety so it can grow again</p>
 						<p>Curious, clever, and resilient, she knows anything is possible if you just give it a chance!</p>
 					</div>
-					<img class='' src="files/lowRes/amaraOnly_withStrings.png">
 				</div>
 			</div>
 
 			<!-- Desktop -->
 			<div style="width:100%;" class="desktop_only">
-				<div class="container" style="padding-bottom:25dvh;">
-					<div class="columnDiv half">
-						<div style="align-self: flex-start;">
-							<div class="spacer"></div>
-							<h2>Meet Amara</h2>
-							Our film's lead is a fearless and inventive spirit. With one string cut, she discovers the strength to fight against the Helping Hands. 
-							<p>Guided by her mother's love for plants and her brother's passion for engineering, Amara works to rebuild what the world has lost. Her journey centers on helping the last surviving flower, Little Ray, reach safety so it can grow again</p>
-							<p>Curious, clever, and resilient, she knows anything is possible<br>if you just give it a chance!</p>
-						</div>
-						<img class='' src="files/lowRes/amaraOnly_withStrings.png" style="scale:1.3; z-index:-2;">
+				<div class="specialDiv">
+					<div style="position:absolute; top:50px; left:0; width:50%;">
+						<h2>Meet Amara</h2>
+						Our film's lead is a fearless and inventive spirit. With one string cut, she discovers the strength to fight against the Helping Hands. 
+						<p>Guided by her mother's love for plants and her brother's passion for engineering, Amara works to rebuild what the world has lost. Her journey centers on helping the last surviving flower, Little Ray, reach safety so it can grow again</p>
+						<p>Curious, clever, and resilient, she knows anything is possible<br>if you just give it a chance!</p>
 					</div>
-					<img src="files/lowRes/desktop/amaraHouse.png" style="position:absolute; bottom:0; width:100%; height:auto; z-index:-10;">
+					<img src="files/lowRes/amaraOnly_withStrings.png" style="position:absolute; top:0; right:0; height:90%;">
+					<img src="files/lowRes/desktop/amaraHouse.png" style="position:absolute; bottom:0; width:100%; height:auto; z-index:-10; filter: brightness(0.7) blur(1px);">
 				</div>
 			</div>
 		</section>
@@ -104,17 +109,14 @@
 		<section>
 			<!-- Desktop -->
 			<div style="width:100%;" class="desktop_only">
-				<div class="spacer"></div>
-				<div class="container" style="min-height: 90dvh">
-					<div style="width:100%;">
-						<div style="text-align: right; width:50%; float:right;">
-							<h2 style="text-align: right;">Meet Toby</h2>
-							Toby, Amara’s neighbor, is quite good at hide-and-go-seek, watching the strung-up world from the safety of his treehouse. In an effort to hang onto the past he remembers, he spends most of his time watching reruns of his favorite TB show, <em>Harmonious Rex and the Electrobites</em>.
-							<p>Despite being afraid of the world outside his backyard, Toby will do anything to help Amara.</p>
-						</div>	
+				<div class="specialDiv" style="aspect-ratio: 16/11;">
+					<div style="position:absolute; top:50px; right:0; width:50%; text-align: right;">
+						<h2 style="text-align: right;">Meet Toby</h2>
+						Toby, Amara’s neighbor, is quite good at hide-and-go-seek, watching the strung-up world from the safety of his treehouse. In an effort to hang onto the past he remembers, he spends most of his time watching reruns of his favorite TB show, <em>Harmonious Rex and the Electrobites</em>.
+						<p>Despite being afraid of the world outside his backyard, Toby will do anything to help Amara.</p>
 					</div>
-					<img src="files/lowRes/desktop/tobyWaving_desktop.png" style="position:absolute; bottom:-8%; left:6%; width:50%; height:auto;">
-					<img src="files/fullRes/tobyBackyardClear.png" style="position:absolute; bottom:0; width:100%; height:auto; z-index:-10;">
+					<img src="files/lowRes/desktop/tobyWaving_desktop.png" style="position:absolute; bottom:-40px; left:5%; height:55%;">
+					<img src="files/fullRes/tobyBackyardClear.png" style="position:absolute; bottom:0; width:100%; height:auto; z-index:-10; filter: brightness(0.7) blur(1px);">
 				</div>
 			</div>
 		
@@ -137,10 +139,19 @@
 		<div style="width:100%; margin-bottom:-5px;">
 			<img src="files/fullRes/pageTear.png" style="width:100%; height:auto;">
 		</div>
-		<div style="width:100%; margin:0; padding:0; background:#676660">
+
+	<!-- THE HELPING HANDS -->
+		<div style="width:100%; margin:0; padding:0;" class="darkSection">
 			<section>
-				<div class="container">
-					<img style='width:100%;' src="files/lowRes/helpingHands.png">
+				<div class="container" style="text-align: center;">
+					<img style='width:100%; max-width:900px; margin:auto;' src="files/lowRes/helpingHands.png">
+				</div>
+
+				<div class="container" style="text-align: center;">
+					<h2>The Helping Hands</h2>
+					These outer-wordly stone hands
+					<p>These outer-wordly stone controllers have descended upon Evergreen and strung up the town.</p>
+					<p>Under the guise of providing uniformity, structure, and purpose, the Hands employ mechanical tyrants and puppet-like control over the town's citizens to mine resources and exploit the world they've conquered.</p>
 				</div>
 			</section>
 		</div>
@@ -151,7 +162,7 @@
 	<!-- Original Music -->
 	<section>
 		<div class="container" style="text-align: center;">
-			<h2>Featuring an Original Soundtrack</h2>
+			<h2>Featuring an Original Musical Soundtrack</h2>
 		</div>
 		<div class="container" style="max-width: 900px;">
 			<div class="columnDiv smaller">
@@ -166,7 +177,7 @@
 						<li>Little Ray and I</li>
 						<li>Into the Stars <span style="font-size:0.8em">(Instrumental)</span></li>
 						<li>Little Ray and I <span style="font-size:0.8em">(Reprise)</span></li>
-						<li>Ties That Bind <span style="font-size:0.8em">(Cover)</span></li>
+						<li>The Ties That Bind <span style="font-size:0.8em">(Cover)</span></li>
 						<li>Give it a Chance</li>
 					</ol>
 				</div>
@@ -179,11 +190,26 @@
 
 	<!-- Animatic Video -->
 	<section>
-		<h2 style="text-align:center;">Watch the Animatic</h2>
 		<div class="container">
-			<iframe width="100%" style="aspect-ratio: 16/9; border-radius: 5%; border:30px solid #99542f"
+			<img src="files/fullRes/sliderBorder.png" style="position:absolute; top:0; left:0; width:100%; height:100%; pointer-events: none;">
+			<iframe width="100%" style="aspect-ratio: 16/9; border-radius: 5%;"
 				src="https://www.youtube.com/embed/HxK2HCyDksg?si=rfdM4_UOBOdt1h25" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
 			</iframe>
+		</div>
+	</section>
+
+	<div class="spacer"></div>
+
+	<section>
+		<div class="container">
+			<div class="columnDiv smaller">
+				<img src="files/lowRes/LR-amaraAndLittleRay.png">
+				<div style="text-align:right">
+					<h2>Support the Film</h2>
+					If you would like to become a part of this special project, please connect with us at
+					<p><a href='tiesthatbindfeature@gmail.com'>tiesthatbindfeature@gmail.com</a></p>
+				</div>
+			</div>
 		</div>
 	</section>
 	

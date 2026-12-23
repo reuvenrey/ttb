@@ -46,10 +46,10 @@ if(localStorage.getItem('allowViewing') == 'true'){
 }
 
 function bypassDisclaimer(){
-    if(document.getElementById('pEnter').value == 'amara'){
+    if(document.getElementById('pEnter').value == 'toby'){
         localStorage.setItem('allowViewing', 'true');
         window.location.reload();
-    }else if(document.getElementById('pEnter').value == 'jacob'){
+    }else if(document.getElementById('pEnter').value == 'amara'){
         localStorage.setItem('allowViewing', 'alwaysTrue');
         window.location.reload();
     }else{
