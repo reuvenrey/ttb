@@ -99,7 +99,7 @@ a {color:var(--darkGray);}
 			.sliderContainer > .slide > .text {color:var(--lightGreen); font-size:27px; text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.5); position:absolute; width:50%;}
 				.sliderContainer > .slide > .text.btmRight {text-align: right; right:5%; bottom:17%;}
 
-		.sliderContainer > .btnContainer {position:absolute; z-index:799; bottom:5px; left:50%; transform: translateX(-50%);}
+		.sliderContainer > .btnContainer {position:absolute; z-index:799; bottom:30px; left:50%; transform: translateX(-50%);}
 			.sliderContainer > .btnContainer > button {cursor:pointer; border:none; background:none; transition:0.5s;}
 				.sliderContainer > .btnContainer > button:hover {scale:1.25;}
 
